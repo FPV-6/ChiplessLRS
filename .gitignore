@@ -1,0 +1,5 @@
+# ESP-IDF build output
+esp-sdr-main/build/
+esp-sdr-main/sdkconfig
+esp-sdr-main/sdkconfig.old
+__pycache__/
