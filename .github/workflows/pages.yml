@@ -3,7 +3,7 @@ name: Web flasher
 on:
   push:
     branches: [main]
-    paths: [web/**, release/**, assets/logo.webp, .github/workflows/pages.yml]
+    paths: [web/**, release/**, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -31,7 +31,6 @@ jobs:
           mkdir _site
           cp web/*.html web/*.json _site/
           cp release/ChiplessLRS-full.bin release/ChiplessLRS-app.bin _site/
-          cp assets/logo.webp _site/
           version="$(date -u -d "$(git log -1 --format=%cI -- release)" +%Y-%m-%d)-$(git log -1 --format=%h -- release)"
           sed -i "s/__VERSION__/${version}/" _site/manifest-*.json
           touch _site/.nojekyll

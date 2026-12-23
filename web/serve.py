@@ -17,7 +17,7 @@ site = pathlib.Path(tempfile.mkdtemp(prefix="chiplesslrs-site-"))
 for f in (root / "web").iterdir():
     if f.is_file() and f.name != "serve.py":
         shutil.copy(f, site)
-for f in ("release/ChiplessLRS-full.bin", "release/ChiplessLRS-app.bin", "assets/logo.webp"):
+for f in ("release/ChiplessLRS-full.bin", "release/ChiplessLRS-app.bin"):
     shutil.copy(root / f, site)
 
 try:
