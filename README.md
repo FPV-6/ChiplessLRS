@@ -54,6 +54,8 @@ It is a bench tool, separate from the ESP32-S3 receiver described here.
 | 6 | D5 | 1500 µs |
 
 Power the servos from their own 5 V supply and connect its ground to the XIAO's GND.
+See the **[wiring diagram](https://sketchaholic.github.io/ChiplessLRS/wiring.html)** for a full example
+with an ESC, servos and a battery.
 
 ## Flash your own ESP32-S3
 
